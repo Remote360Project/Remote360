@@ -12,6 +12,16 @@ the instructions. See [INSTALL.md](INSTALL.md).
 
 Already using Remote360? Update from **Settings → Updates** in the app.
 
+## Hardware compatibility
+
+Remote360 and R360 have only been developed and tested on Xbox 360 consoles with the following configurations:
+
+- **Modification:** RGH3
+- **Motherboards:** Trinity and Corona
+- **Dashboard:** 2.0.17559.0
+
+Other motherboard revisions, modification methods and dashboard versions have not been tested. Compatibility with these configurations is not guaranteed.
+
 ## About this project
 
 Technical support is not provided. Public bug reports, feature requests and contributions
